@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="100%" height="100%">
+  <defs>
+    <path id="petal" d="M120 120 C 145 70, 150 15, 120 0 C 90 15, 95 70, 120 120" />
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <g transform="rotate(7.5 120 120)">
+    <use href="#petal" fill="#d81b60" transform="rotate(0 120 120)" />
+    <use href="#petal" fill="#8e24aa" transform="rotate(30 120 120)" />
+    <use href="#petal" fill="#1e88e5" transform="rotate(60 120 120)" />
+    <use href="#petal" fill="#00acc1" transform="rotate(90 120 120)" />
+    <use href="#petal" fill="#43a047" transform="rotate(120 120 120)" />
+    <use href="#petal" fill="#c0ca33" transform="rotate(150 120 120)" />
+    <use href="#petal" fill="#ffb300" transform="rotate(180 120 120)" />
+    <use href="#petal" fill="#fb8c00" transform="rotate(210 120 120)" />
+    <use href="#petal" fill="#e53935" transform="rotate(240 120 120)" />
+    <use href="#petal" fill="#d81b60" transform="rotate(270 120 120)" />
+    <use href="#petal" fill="#8e24aa" transform="rotate(300 120 120)" />
+    <use href="#petal" fill="#1e88e5" transform="rotate(330 120 120)" />
+  </g>
+
+  <g filter="url(#shadow)">
+    <use href="#petal" fill="#e91e63" transform="rotate(0 120 120)" />
+    <use href="#petal" fill="#9c27b0" transform="rotate(22.5 120 120)" />
+    <use href="#petal" fill="#3f51b5" transform="rotate(45 120 120)" />
+    <use href="#petal" fill="#03a9f4" transform="rotate(67.5 120 120)" />
+    <use href="#petal" fill="#00bcd4" transform="rotate(90 120 120)" />
+    <use href="#petal" fill="#4caf50" transform="rotate(112.5 120 120)" />
+    <use href="#petal" fill="#8bc34a" transform="rotate(135 120 120)" />
+    <use href="#petal" fill="#cddc39" transform="rotate(157.5 120 120)" />
+    <use href="#petal" fill="#ffeb3b" transform="rotate(180 120 120)" />
+    <use href="#petal" fill="#ffc107" transform="rotate(202.5 120 120)" />
+    <use href="#petal" fill="#ff9800" transform="rotate(225 120 120)" />
+    <use href="#petal" fill="#ff5722" transform="rotate(247.5 120 120)" />
+    <use href="#petal" fill="#f44336" transform="rotate(270 120 120)" />
+    <use href="#petal" fill="#e91e63" transform="rotate(292.5 120 120)" />
+    <use href="#petal" fill="#9c27b0" transform="rotate(315 120 120)" />
+    <use href="#petal" fill="#2196f3" transform="rotate(337.5 120 120)" />
+  </g>
+
+  <circle cx="120" cy="120" r="55" fill="#ffffff" filter="url(#shadow)" />
+</svg>
